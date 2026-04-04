@@ -73,6 +73,26 @@
   body {
     @apply bg-background text-foreground;
   }
+
+  /* Fix invisible text in all form fields */
+  input,
+  textarea,
+  select {
+    @apply text-foreground bg-background;
+    color: hsl(var(--foreground));
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: hsl(var(--muted-foreground));
+    opacity: 1;
+  }
+
+  /* Ensure native select options are visible */
+  option {
+    color: hsl(var(--foreground));
+    background-color: hsl(var(--background));
+  }
 }
 
 /* Smooth scrolling */

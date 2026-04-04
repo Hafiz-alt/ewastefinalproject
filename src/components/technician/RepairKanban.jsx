@@ -32,6 +32,7 @@ const priorityColors = {
 export default function RepairKanban({ repairs, onStatusUpdate }) {
     const columns = [
         { id: 'pending', title: 'Pending', color: 'bg-yellow-500/10 text-yellow-700 border-yellow-200' },
+        { id: 'assigned', title: 'Assigned', color: 'bg-indigo-500/10 text-indigo-700 border-indigo-200' },
         { id: 'diagnosing', title: 'Diagnosing', color: 'bg-purple-500/10 text-purple-700 border-purple-200' },
         { id: 'repairing', title: 'In Repair', color: 'bg-blue-500/10 text-blue-700 border-blue-200' },
         { id: 'completed', title: 'Completed', color: 'bg-emerald-500/10 text-emerald-700 border-emerald-200' },
