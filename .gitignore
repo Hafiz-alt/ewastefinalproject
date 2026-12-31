@@ -112,3 +112,7 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Local development environment
+.env.local
+.env.*.local
