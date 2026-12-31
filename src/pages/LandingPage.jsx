@@ -94,11 +94,11 @@ const stats = [
 ];
 
 const partners = [
-  'GreenTech Solutions',
-  'EcoElectronics',
-  'Sustainable Future',
-  'TechRecycle Inc.',
-  'CircuitBoard Recyclers'
+  'Recycling facilities',
+  'Electronics repair',
+  'Sustainability groups',
+  'Collection services',
+  'Materials recovery'
 ];
 
 export default function LandingPage() {
@@ -272,9 +272,9 @@ export default function LandingPage() {
         <div id="impact" className="py-16 bg-gray-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Environmental Impact</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">Illustrative Impact Metrics</h2>
               <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                Join over 350 community members making a difference through responsible e-waste management.
+                Sample figures demonstrate the interface; they are not measured recycling outcomes, user counts, or ratings.
               </p>
             </div>
             
@@ -291,9 +291,9 @@ export default function LandingPage() {
               <div className="p-8">
                 <div className="flex flex-col md:flex-row items-center justify-between">
                   <div className="mb-6 md:mb-0 md:w-1/2">
-                    <h3 className="text-2xl font-bold text-gray-900 mb-4">Making a Measurable Difference</h3>
+                    <h3 className="text-2xl font-bold text-gray-900 mb-4">Potential Environmental Benefits</h3>
                     <p className="text-gray-600 mb-4">
-                      Every device recycled or repaired through our platform contributes to reducing e-waste in landfills and conserving valuable resources.
+                      Responsible recycling and repair can help reduce e-waste in landfills and conserve valuable resources.
                     </p>
                     <ul className="space-y-2">
                       {[
@@ -423,9 +423,9 @@ export default function LandingPage() {
         <div id="testimonials" className="py-16 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">What Our Users Say</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">Illustrative User Scenarios</h2>
               <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                Hear from the people who are making a difference with our platform.
+                These fictional examples and stock portraits illustrate intended use cases; they are not testimonials from actual users.
               </p>
             </div>
             
@@ -473,7 +473,8 @@ export default function LandingPage() {
         <div className="py-12 bg-gray-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-8">
-              <h2 className="text-2xl font-bold text-gray-900">Trusted Partners</h2>
+              <h2 className="text-2xl font-bold text-gray-900">Illustrative Partner Categories</h2>
+              <p className="text-gray-600 mt-2">Examples of potential collaborators, not confirmed partnerships.</p>
             </div>
             
             <div className="flex flex-wrap justify-center gap-8 items-center">
